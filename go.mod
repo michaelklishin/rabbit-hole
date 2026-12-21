@@ -2,7 +2,7 @@ module github.com/michaelklishin/rabbit-hole/v3
 
 require (
 	github.com/onsi/ginkgo/v2 v2.37.0
-	github.com/onsi/gomega v1.45.0
+	github.com/onsi/gomega v1.46.0
 	github.com/rabbitmq/amqp091-go v1.17.0
 )
 
